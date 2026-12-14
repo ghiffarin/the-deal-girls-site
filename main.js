@@ -64,6 +64,9 @@
     a.href = url;
     if (/^https?:/.test(url)) { a.target = '_blank'; a.rel = 'noopener'; }
   });
+  document.querySelectorAll('[data-email-text]').forEach(function (a) {
+    if (cfg.contactEmail) a.textContent = cfg.contactEmail;
+  });
   if (!cfg.newsletterUrl) document.querySelectorAll('[data-needs="newsletter"]').forEach(function (el) { el.hidden = true; });
   if (!cfg.eventsUrl) document.querySelectorAll('[data-needs="events"]').forEach(function (el) { el.hidden = true; });
 

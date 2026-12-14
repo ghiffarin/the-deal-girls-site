@@ -1,6 +1,6 @@
 # The Deal Girls — website
 
-Plain HTML/CSS/JS. No build step. Hosted on Vercel from GitHub.
+Plain HTML/CSS/JS. No build step. Hosted on GitHub Pages from the `main` branch. The `CNAME` file holds the custom domain: never delete it, or the site falls off thedealgirls.com.
 
 ## What lives where
 
@@ -8,6 +8,8 @@ Plain HTML/CSS/JS. No build step. Hosted on Vercel from GitHub.
 |---|---|
 | `index.html` | All page text and sections |
 | `styles.css` | Colours, fonts, layout |
+| `fonts.css`, `assets/fonts/` | Self-hosted fonts. Don't load fonts from Google again, it sends visitor IPs to Google |
+| `privacy.html` | Privacy page. Update it when you add a new outside service (analytics, newsletter tool, embed) |
 | `config.js` | **Links you'll change often**: Apply form, newsletter, contact email, socials, testimonials |
 | `main.js` | Interactions (menu, city tabs, partner chips, photo/logo loading). Don't need to touch |
 | `assets/img/` | Photos. See the README in that folder for file names |
@@ -27,3 +29,8 @@ Plain HTML/CSS/JS. No build step. Hosted on Vercel from GitHub.
 - The link preview image is `assets/img/og-image.jpg` (1200 × 630). Until that file is uploaded, links shared on LinkedIn or WhatsApp show no image.
 - `index.html` has a `<script type="application/ld+json">` block in its `<head>`. It tells Google the site name is "The Deal Girls" and links the Instagram and LinkedIn accounts. If you change the Instagram or LinkedIn URL in `config.js`, change it in this block too.
 - Keep the homepage `<meta name="description">` in line with the hero headline and under about 160 characters. When the two drift apart, Google tends to write its own snippet instead.
+
+## Security
+
+- Every page has a `Content-Security-Policy` meta tag. It only allows files from this site. If you add an outside script, font, embed or image host, add its domain to that tag on every page, or the browser will block it.
+- Keep 2FA on for GitHub, GoDaddy, Tally and Zoho. Those accounts are the real way into this site.

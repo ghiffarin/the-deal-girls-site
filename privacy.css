@@ -1,0 +1,7 @@
+/* The Deal Girls — Privacy page. Loads after styles.css and reuses its tokens. */
+.privacy .section__inner { max-width: 760px; }
+.privacy h1 { margin-bottom: 0.5rem; }
+.privacy__updated { opacity: 0.6; margin-bottom: 2.5rem; }
+.privacy h2 { font-size: 1.35rem; margin: 2.25rem 0 0.6rem; }
+.privacy p { line-height: 1.65; margin: 0 0 1rem; }
+.privacy a { text-decoration: underline; text-underline-offset: 2px; }
