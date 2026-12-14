@@ -1,7 +1,7 @@
 /*
   THE DEAL GIRLS — SITE SETTINGS
   Edit the values between the quotes. Leave a value as "" if you don't have it yet.
-  Save, commit to GitHub, and Vercel puts it live in about a minute.
+  Save, commit to GitHub, and GitHub Pages puts it live in about a minute.
 */
 window.TDG_CONFIG = {
   // Where every "Apply" button goes (e.g. a Tally, Typeform or Google Form link)

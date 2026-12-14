@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <title>About The Deal Girls</title>
 <meta name="description" content="The Deal Girls is a media and community platform for women curious about startups and venture capital. Meet the team and see how we got here.">
 <meta name="theme-color" content="#FFF9F5">
@@ -22,9 +23,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The Deal Girls community at the Netherlands Edition event">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Gloock&display=swap">
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="about.css">
 </head>
@@ -219,6 +218,7 @@
       <a href="https://www.linkedin.com/" data-link="linkedin">LinkedIn</a>
       <a href="#" data-link="newsletter" data-needs="newsletter">Newsletter</a>
       <a href="#contact" data-link="contact">Contact</a>
+      <a href="/privacy">Privacy</a>
     </nav>
     <span>© <span id="year">2026</span> The Deal Girls</span>
   </div>
